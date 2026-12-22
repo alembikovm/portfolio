@@ -60,9 +60,9 @@ export const site = {
   email: "alembikovm@gmail.com",
   cv: "/Marat_Alembikov_CV.pdf",
   /** Put a photo in /public and set the path, e.g. "/portrait.jpg". */
-  portrait: "/portrait-violet.jpg" as string | null,
+  portrait: "/portrait.jpg" as string | null,
   /** CSS object-position: keeps the face in frame for both the wide and the card crop. */
-  portraitFocus: "52% 14%",
+  portraitFocus: "50% 28%",
   city: "Almaty",
   year: 2026,
 
